@@ -1,9 +1,41 @@
 * {
   padding: 0;
   margin: 0;
-  box-sizing: border-box;
 }
 
 body {
   background-color: #1f2937;
+  box-sizing: border-box;
+}
+
+.container {
+  height: 100vh;
+  width: auto;
+  margin: 20px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+}
+
+.nav-right {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-left: auto;
+}
+
+.nav-title {
+  color: white;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: white;
 }
