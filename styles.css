@@ -18,6 +18,7 @@ body {
 /* NAVBAR */
 .navbar {
   display: flex;
+  margin-bottom: 100px;
 }
 
 .nav-right {
@@ -48,10 +49,38 @@ h1 {
 /* HERO SECTION */
 .hero {
   display: flex;
-  justify-content: space-evenly;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 150px;
+  align-items: center;
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+h2 {
+  font-size: 40px;
 }
 
 .hero-image {
-  height: 500px;
+  height: 300px;
   width: 500px;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 400px;
+}
+
+.box button {
+  align-self: flex-start;
+  background-color: #3882f6;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 8px 32px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
 }
