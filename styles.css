@@ -6,6 +6,7 @@
 body {
   background-color: #1f2937;
   box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
 }
 
 .container {
@@ -15,7 +16,6 @@ body {
 }
 
 /* NAVBAR */
-
 .navbar {
   display: flex;
 }
@@ -38,4 +38,20 @@ li {
 a {
   text-decoration: none;
   color: white;
+}
+
+h1 {
+  font-size: 24px;
+  color: #f9faf8;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.hero-image {
+  height: 500px;
+  width: 500px;
 }
